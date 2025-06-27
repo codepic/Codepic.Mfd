@@ -1,0 +1,3 @@
+﻿jump:
+	SendInput {Space}
+return 

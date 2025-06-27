@@ -1,7 +1,25 @@
 using Codepic.StarCitizen.Mfd.Server.Services;
 using Codepic.StarCitizen.Mfd.Server.Services.Hubs;
+using Microsoft.AspNetCore.SignalR.Client;
+using System.Net;
+using System.Net.Sockets;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// CORS
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("CorsPolicy", builder =>
+    {
+        builder.WithOrigins([
+                "http://localhost:3000",
+                "http://192.168.68.55:3000"
+            ])
+            .AllowAnyHeader()
+            .AllowAnyMethod()
+            .AllowCredentials();
+    });
+});
 
 // Add services to the container.
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
@@ -17,6 +35,8 @@ builder.Services.AddHostedService<Worker>();
 builder.Services.AddSignalR();
 
 var app = builder.Build();
+
+app.UseCors("CorsPolicy");
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -34,7 +54,7 @@ var summaries = new[]
 
 app.MapGet("/weatherforecast", () =>
 {
-    var forecast =  Enumerable.Range(1, 5).Select(index =>
+    var forecast = Enumerable.Range(1, 5).Select(index =>
         new WeatherForecast
         (
             DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
@@ -48,6 +68,22 @@ app.MapGet("/weatherforecast", () =>
 .WithOpenApi();
 
 app.MapHub<Mfd>("/hub");
+
+string _localIpAddress = string.Empty;
+
+using (Socket socket = new Socket(AddressFamily.InterNetwork, SocketType.Dgram, 0))
+{
+    socket.Connect("8.8.8.8", 65530);
+    IPEndPoint? endPoint = socket.LocalEndPoint as IPEndPoint;
+    if (endPoint != null)
+    {
+        _localIpAddress = endPoint.Address.ToString();
+    }
+    else
+    {
+        _localIpAddress = "127.0.0.1";
+    }
+}
 
 app.Run();
 

@@ -1,11 +1,17 @@
-﻿using Microsoft.AspNetCore.SignalR;
+﻿using Codepic.StarCitizen.Mfd.Server.Services.Platform;
+using Microsoft.AspNetCore.SignalR;
+using SharpHook;
 
 namespace Codepic.StarCitizen.Mfd.Server.Services.Hubs;
 
-public class Mfd : Hub
+public partial class Mfd : Hub
 {
-    public async Task SendMessage(string user, string message)
+    private static Class2 _interActionService = new Class2();
+
+    public async Task SendMessage(string timestamp, string message)
     {
-        await Clients.All.SendAsync("ReceiveMessage", user, message);
+        await _interActionService.ExecuteLabel(message);
+
+        await Clients.All.SendAsync("ServerMessage", timestamp, message);
     }
 }

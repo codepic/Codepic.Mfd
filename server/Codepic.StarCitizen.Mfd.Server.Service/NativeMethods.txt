@@ -1,0 +1,6 @@
+﻿FindWindow
+FindWindowEx
+PostMessage
+ShowWindow
+SetForegroundWindow
+EnumChildWindows
