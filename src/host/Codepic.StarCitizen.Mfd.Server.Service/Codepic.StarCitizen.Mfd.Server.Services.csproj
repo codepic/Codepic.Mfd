@@ -21,6 +21,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\AutoHotkey.Interop\src\AutoHotkey.Interop\AutoHotkey.Interop.csproj" />
+    <ProjectReference Include="..\..\lib\AutoHotkey.Interop\src\AutoHotkey.Interop\AutoHotkey.Interop.csproj" />
   </ItemGroup>
 </Project>
