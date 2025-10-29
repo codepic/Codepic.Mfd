@@ -4,7 +4,9 @@
 			"path": "."
 		}
 	],
-	"settings": {},
+	"settings": {
+		"dotnet.automaticallyCreateSolutionInWorkspace": true
+	},
 	"extensions": {
 		"recommendations": [
 			"sanity-io.vscode-sanity"
