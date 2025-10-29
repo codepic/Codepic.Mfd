@@ -6,9 +6,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "host", "host", "{981C2CF6-E5BB-602A-511C-234B538302B0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Server.Api", "src\host\Codepic.StarCitizen.Mfd.Server.Api\Codepic.StarCitizen.Mfd.Server.Api.csproj", "{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Host.Api", "src\host\Codepic.StarCitizen.Mfd.Host.Api\Codepic.StarCitizen.Mfd.Host.Api.csproj", "{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Server.Services", "src\host\Codepic.StarCitizen.Mfd.Server.Service\Codepic.StarCitizen.Mfd.Server.Services.csproj", "{695983B5-268D-692C-6A07-FFCC314A4D82}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Host.Services", "src\host\Codepic.StarCitizen.Mfd.Host.Service\Codepic.StarCitizen.Mfd.Host.Services.csproj", "{695983B5-268D-692C-6A07-FFCC314A4D82}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "relay", "relay", "{3E0455BC-32EA-5903-AAF6-6B5D9768BDBD}"
 EndProject

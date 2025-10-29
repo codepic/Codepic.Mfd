@@ -61,7 +61,7 @@ Codepic Star Citizen MFD is a system designed to act as a physical Multi-Functio
 ### Running the System
 1. Start the server:
    ```bash
-   cd server/Codepic.StarCitizen.Mfd.Server.Service
+   cd server/Codepic.StarCitizen.Mfd.Host.Service
    dotnet run
    ```
 2. Start the client:

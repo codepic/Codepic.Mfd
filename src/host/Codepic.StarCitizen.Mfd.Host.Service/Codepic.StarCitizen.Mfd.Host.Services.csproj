@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <UserSecretsId>dotnet-Codepic.StarCitizen.Mfd.Server.Service-fb283dae-b928-4e2a-a7bc-f9b2e3a4e2a3</UserSecretsId>
+    <UserSecretsId>dotnet-Codepic.StarCitizen.Mfd.Host.Service-fb283dae-b928-4e2a-a7bc-f9b2e3a4e2a3</UserSecretsId>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
