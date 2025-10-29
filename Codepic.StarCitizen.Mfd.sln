@@ -1,0 +1,79 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "host", "host", "{981C2CF6-E5BB-602A-511C-234B538302B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Server.Api", "src\host\Codepic.StarCitizen.Mfd.Server.Api\Codepic.StarCitizen.Mfd.Server.Api.csproj", "{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Server.Services", "src\host\Codepic.StarCitizen.Mfd.Server.Service\Codepic.StarCitizen.Mfd.Server.Services.csproj", "{695983B5-268D-692C-6A07-FFCC314A4D82}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "relay", "relay", "{3E0455BC-32EA-5903-AAF6-6B5D9768BDBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Codepic.StarCitizen.Mfd.Relay", "src\relay\Codepic.StarCitizen.Mfd.Relay\Codepic.StarCitizen.Mfd.Relay.csproj", "{BDABDA03-FF96-C724-5B25-C32263251D07}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{60F8C46A-F32D-BE63-A7A0-43DD10EE6710}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AutoHotkey.Interop", "AutoHotkey.Interop", "{E406702A-9F45-AD4F-D6A9-CA29C3B7F822}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{95F908C2-CE29-FC13-2B5E-C7104FF039D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoHotkey.Interop", "src\lib\AutoHotkey.Interop\src\AutoHotkey.Interop\AutoHotkey.Interop.csproj", "{332EDA0B-8713-4A03-D6AB-E78DC43F0067}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoHotkey.Interop.Tests", "src\lib\AutoHotkey.Interop\src\AutoHotkey.Interop.Tests\AutoHotkey.Interop.Tests.csproj", "{EC4BF459-953D-1A67-4C88-56852BB2C7B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Example", "src\lib\AutoHotkey.Interop\src\Example\Example.csproj", "{EB71A711-6B70-BE39-0746-2347C30BB8B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659}.Release|Any CPU.Build.0 = Release|Any CPU
+		{695983B5-268D-692C-6A07-FFCC314A4D82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{695983B5-268D-692C-6A07-FFCC314A4D82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{695983B5-268D-692C-6A07-FFCC314A4D82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{695983B5-268D-692C-6A07-FFCC314A4D82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDABDA03-FF96-C724-5B25-C32263251D07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDABDA03-FF96-C724-5B25-C32263251D07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDABDA03-FF96-C724-5B25-C32263251D07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDABDA03-FF96-C724-5B25-C32263251D07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{332EDA0B-8713-4A03-D6AB-E78DC43F0067}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{332EDA0B-8713-4A03-D6AB-E78DC43F0067}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{332EDA0B-8713-4A03-D6AB-E78DC43F0067}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{332EDA0B-8713-4A03-D6AB-E78DC43F0067}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC4BF459-953D-1A67-4C88-56852BB2C7B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC4BF459-953D-1A67-4C88-56852BB2C7B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC4BF459-953D-1A67-4C88-56852BB2C7B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC4BF459-953D-1A67-4C88-56852BB2C7B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB71A711-6B70-BE39-0746-2347C30BB8B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB71A711-6B70-BE39-0746-2347C30BB8B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB71A711-6B70-BE39-0746-2347C30BB8B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB71A711-6B70-BE39-0746-2347C30BB8B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{981C2CF6-E5BB-602A-511C-234B538302B0} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{13BE0CC8-D1BE-E1E3-AFBA-6A3763D15659} = {981C2CF6-E5BB-602A-511C-234B538302B0}
+		{695983B5-268D-692C-6A07-FFCC314A4D82} = {981C2CF6-E5BB-602A-511C-234B538302B0}
+		{3E0455BC-32EA-5903-AAF6-6B5D9768BDBD} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{BDABDA03-FF96-C724-5B25-C32263251D07} = {3E0455BC-32EA-5903-AAF6-6B5D9768BDBD}
+		{60F8C46A-F32D-BE63-A7A0-43DD10EE6710} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{E406702A-9F45-AD4F-D6A9-CA29C3B7F822} = {60F8C46A-F32D-BE63-A7A0-43DD10EE6710}
+		{95F908C2-CE29-FC13-2B5E-C7104FF039D9} = {E406702A-9F45-AD4F-D6A9-CA29C3B7F822}
+		{332EDA0B-8713-4A03-D6AB-E78DC43F0067} = {95F908C2-CE29-FC13-2B5E-C7104FF039D9}
+		{EC4BF459-953D-1A67-4C88-56852BB2C7B6} = {95F908C2-CE29-FC13-2B5E-C7104FF039D9}
+		{EB71A711-6B70-BE39-0746-2347C30BB8B2} = {95F908C2-CE29-FC13-2B5E-C7104FF039D9}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {469A1408-BAA7-4C84-9F17-A9A05887F4D1}
+	EndGlobalSection
+EndGlobal
