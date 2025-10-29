@@ -1,6 +1,5 @@
 using Codepic.StarCitizen.Mfd.Server.Services;
 using Codepic.StarCitizen.Mfd.Server.Services.Hubs;
-using Microsoft.AspNetCore.SignalR.Client;
 using System.Net;
 using System.Net.Sockets;
 
@@ -22,9 +21,8 @@ builder.Services.AddCors(options =>
 });
 
 // Add services to the container.
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddOpenApi();
 
 
 // Windows Service
@@ -41,8 +39,7 @@ app.UseCors("CorsPolicy");
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    app.MapOpenApi();
 }
 
 app.UseHttpsRedirection();
@@ -64,8 +61,7 @@ app.MapGet("/weatherforecast", () =>
         .ToArray();
     return forecast;
 })
-.WithName("GetWeatherForecast")
-.WithOpenApi();
+.WithName("GetWeatherForecast");
 
 app.MapHub<Mfd>("/hub");
 
