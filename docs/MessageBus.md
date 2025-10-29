@@ -1,6 +1,17 @@
+---
+title: Client-Host MessageBus
+status: draft
+lastUpdated: 2025-10-30
+tags:
+    - host
+    - messaging
+review_passes:
+    vocabulary-review: 2025-10-30
+---
+
 # `MessageBus`: In-Process Pub-Sub for Vocabulary Messages
 
-The `MessageBus` is a lightweight, in-process publish-subscribe infrastructure for routing and reacting to vocabulary messages on the server. It decouples command handling, data flow, and module communication by allowing multiple subscribers to listen for specific `namespace:label` message topics.
+The `MessageBus` is a lightweight, in-process publish-subscribe infrastructure for routing and reacting to vocabulary messages on the server. It decouples command handling, data flow, and module communication by allowing multiple subscribers to listen for specific `command:label` topics.
 
 ---
 
@@ -13,20 +24,21 @@ The `MessageBus` is a lightweight, in-process publish-subscribe infrastructure f
 
 ---
 
-## 🧱 MessageEnvelope Contract
+## 🧱 Message Contract
 
-All messages follow the same structure:
+Messages use the minimal client-host payload format:
 
-```csharp
-public class MessageEnvelope
+```json
 {
-    public string Namespace { get; set; }
-    public string Label { get; set; }
-    public object Payload { get; set; }
+    "command": "codepic.events.clustercomms:clusterFound",
+    "payload": {
+        "parameters": { /* vocabulary-defined object */ },
+        "timestamp": "2025-06-30T22:40:00Z"
+    }
 }
 ```
 
-A message’s topic is defined by the `Namespace + ":" + Label` key.
+The `command` property combines vocabulary namespace and label separated by a colon. The `payload` contains a `parameters` object plus `timestamp`. Publishers and subscribers share the same `command` string as the topic key.
 
 ---
 
@@ -47,19 +59,22 @@ A message’s topic is defined by the `Namespace + ":" + Label` key.
 ```csharp
 public interface IMessageBus
 {
-    void Subscribe(string topic, Func<MessageEnvelope, Task> handler);
-    void Unsubscribe(string topic, Func<MessageEnvelope, Task> handler);
-    void Publish(MessageEnvelope message);
+    void Subscribe(string topic, Func<object, Task> handler);
+    void Unsubscribe(string topic, Func<object, Task> handler);
+    void Publish(string topic, object payload);
 }
 ```
 
 ### Usage Example
 
 ```csharp
-_bus.Subscribe("codepic.events.clustercomms:clusterFound", async message =>
+_bus.Subscribe("codepic.events.clustercomms:clusterFound", async payload =>
 {
-    var payload = ((JObject)message.Payload).ToObject<RegolithClusterData>();
-    Console.WriteLine($"Cluster ID: {payload.ScoutingFindId}, Ore: {payload.ShipRocks.First().Ores.First().Ore}");
+    var clusterData = ((JObject)payload).ToObject<RegolithClusterData>();
+    _logger.LogInformation(
+        "Cluster found {@ClusterId} with primary ore {Ore}",
+        clusterData.ScoutingFindId,
+        clusterData.ShipRocks.First().Ores.First().Ore);
 });
 ```
 
@@ -92,10 +107,10 @@ This allows components to react to families of messages (e.g., all cluster event
 
 To test components that publish or react to messages:
 
-- Use a mock `IMessageBus` implementation and verify `Publish()` and `Subscribe()` invocations
+- Use a mock `IMessageBus` implementation and verify `Publish(topic, payload)` and `Subscribe(topic, handler)` invocations
 - Simulate concurrent publishing with multiple subscribers
-- Verify deserialization of `MessageEnvelope.Payload` into strong types
-- Ensure subscribers gracefully ignore unexpected or malformed messages
+- Verify deserialization of the payload object into strong types
+- Ensure subscribers gracefully ignore unexpected or malformed payloads
 
 ---
 
@@ -114,7 +129,7 @@ If using in a modular runtime:
 
 ## 🧱 Implementation Guidance
 
-A simple implementation might use a `ConcurrentDictionary<string, List<Func<MessageEnvelope, Task>>>` with thread-safe registration and parallel `Task.WhenAll()` execution per topic.
+A simple implementation might use a `ConcurrentDictionary<string, List<Func<object, Task>>>` with thread-safe registration and parallel `Task.WhenAll()` execution per topic.
 
 More advanced versions could add:
 

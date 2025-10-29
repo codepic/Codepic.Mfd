@@ -1,6 +1,17 @@
+---
+title: Host Lifecycle
+status: draft
+lastUpdated: 2025-10-30
+tags:
+    - host
+    - messaging
+review_passes:
+    vocabulary-review: 2025-10-30
+---
+
 # Lifecycle: Startup, Initialization, and Teardown
 
-This document outlines the runtime lifecycle of the MFD server components, with a focus on how Command Executors, Data Providers, and the Message Bus are initialized, activated, and safely disposed.
+This document outlines the runtime lifecycle of the MFD host components, with a focus on how Command Executors, Data Providers, and the Message Bus are initialized, activated, and safely disposed.
 
 ---
 
@@ -8,7 +19,7 @@ This document outlines the runtime lifecycle of the MFD server components, with 
 
 ### 1. Service Registration (Composition Root)
 
-At startup, the server registers shared infrastructure and components into the DI container.
+At startup, the host registers shared infrastructure and components into the DI container.
 
 - `MessageBus` is registered as a singleton
 - Command Executors are transient or scoped
@@ -29,11 +40,11 @@ On application boot, each Command Executor is bound to a topic via the Message B
 This can be done in `Startup.cs`, `Program.cs`, or via a subscriber initializer module.
 
 ```csharp
-bus.Subscribe("codepic.commandexecutors.clustercomms:connect", async envelope =>
+bus.Subscribe("codepic.commandexecutors.clustercomms:connect", async payload =>
 {
-    var payload = Deserialize<SignalRConnectPayload>(envelope.Payload);
+    var command = ((JObject)payload).ToObject<SignalRConnectPayload>();
     var executor = serviceProvider.GetRequiredService<SignalRConnectionExecutor>();
-    await executor.connect(payload);
+    await executor.ConnectAsync(command);
 });
 ```
 

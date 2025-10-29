@@ -1,6 +1,17 @@
+---
+title: Testing Strategy for Vocabulary Messaging
+status: draft
+lastUpdated: 2025-10-30
+tags:
+    - host
+    - testing
+review_passes:
+    vocabulary-review: 2025-10-30
+---
+
 # TestingStrategy: Validating Executors, Providers & Vocabulary Messages
 
-This document outlines a pragmatic testing strategy for components built on the MFD messaging architecture, including Command Executors, Data Providers, and schema-bound vocabulary messages.
+This document outlines a pragmatic testing strategy for components built on the MFD host messaging architecture, including Command Executors, Data Providers, and schema-bound vocabulary messages.
 
 The goal is to ensure **message-level correctness**, **component behavior**, and **system resilience**—without incurring brittle or redundant test overhead.
 
@@ -8,12 +19,12 @@ The goal is to ensure **message-level correctness**, **component behavior**, and
 
 ## 🎯 Core Testing Goals
 
-| Layer         | What to Validate                                       |
-|---------------|--------------------------------------------------------|
-| Vocabulary    | Schema correctness, required fields, enum enforcement |
-| Executors     | Command routing, side effects, bus emission            |
-| Providers     | External event handling, message publication           |
-| MessageBus    | Topic routing, fan-out delivery, error isolation       |
+| Layer      | What to Validate                                      |
+| ---------- | ----------------------------------------------------- |
+| Vocabulary | Schema correctness, required fields, enum enforcement |
+| Executors  | Command routing, side effects, bus emission           |
+| Providers  | External event handling, message publication          |
+| MessageBus | Topic routing, fan-out delivery, error isolation      |
 
 ---
 
@@ -26,12 +37,27 @@ Vocabulary messages must conform to their declared JSON schema.
 Use a JSON Schema validator (e.g. Ajv for JS/TS or System.Text.Json for C#) to test conformance:
 
 ```csharp
-[Test]
-public void ConnectPayload_ShouldBeValidAgainstSchema()
+[Fact]
+public void CommandPayload_ShouldMatchVocabularySchema()
 {
+    // ARRANGE
+    var expected = true;
     var schema = LoadSchema("connect.json");
-    var payload = new { actor = ..., verb = ..., object = ..., timestamp = ... };
-    Assert.IsTrue(Validate(schema, payload));
+    var payload = new
+    {
+        command = "codepic.commandexecutors.clustercomms:connect",
+        payload = new
+        {
+            parameters = new { hubUrl = "https://example" },
+            timestamp = DateTime.Parse("2025-06-30T22:40:00Z")
+        }
+    };
+
+    // ACT
+    var actual = Validate(schema, payload);
+
+    // ASSERT
+    Assert.Equal(expected, actual);
 }
 ```
 
@@ -54,17 +80,32 @@ Inject mock dependencies (e.g. `IMessageBus`, `ILogger`) and verify:
 - Connection logic is invoked (if applicable)
 
 ```csharp
-[Test]
+[Fact]
 public async Task Executor_ShouldPublishConnectedEvent()
 {
+    // ARRANGE
+    var expectedTopic = "codepic.events.clustercomms:connected";
+    var expected = true;
+    var publishMatched = false;
     var bus = new Mock<IMessageBus>();
-    var executor = new SignalRConnectionExecutor(bus.Object, serviceProvider);
+    bus.Setup(b => b.Publish(It.IsAny<string>(), It.IsAny<object>()))
+       .Callback<string, object>((topic, payload) =>
+       {
+           publishMatched = topic == expectedTopic && MatchesConnectedPayload(payload);
+       });
+    var logger = new Mock<ILogger<SignalRConnectionExecutor>>();
+    var executor = new SignalRConnectionExecutor(bus.Object, logger.Object, serviceProvider);
 
-    await executor.connect(samplePayload);
+    // ACT
+    await executor.ConnectAsync(samplePayload);
+    var actual = publishMatched;
 
-    bus.Verify(b => b.Publish(It.Is<MessageEnvelope>(m => m.Label == "connected")), Times.Once);
+    // ASSERT
+    Assert.Equal(expected, actual);
 }
 ```
+
+`MatchesConnectedPayload` is a helper that inspects the anonymous object for the expected `parameters` and `timestamp` values.
 
 ---
 
@@ -75,9 +116,9 @@ public async Task Executor_ShouldPublishConnectedEvent()
 - Inject a fake/mock `HubConnection` that triggers event handlers with known payloads
 - Assert that message(s) are published into the bus correctly
 
-### ✅ Unit Test: Envelope Formation
+### ✅ Unit Test: Payload Formation
 
-Verify that incoming data transforms into the correct vocabulary envelope.
+Verify that incoming data transforms into the correct vocabulary payload structure (parameters + timestamp) before publishing.
 
 ---
 

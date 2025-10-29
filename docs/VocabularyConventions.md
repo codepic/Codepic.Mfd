@@ -10,14 +10,14 @@ Vocabulary manifests are JSON-based message schemas that act as **machine-readab
 
 Each vocabulary entry includes:
 
-| Field               | Description                                                 |
-|--------------------|-------------------------------------------------------------|
+| Field               | Description                                                         |
+| ------------------- | ------------------------------------------------------------------- |
 | `vocabulary`        | The scoped namespace, e.g., `codepic.commandexecutors.clustercomms` |
-| `label`             | A short, unique action or event name, e.g., `connect`       |
-| `description`       | Human-readable summary of the vocabulary message           |
-| `payloadSchemaType` | Type of schema, e.g. `xapi`, `regolith`, or `xapi+regolith` |
-| `payloadSchema`     | A self-contained JSON Schema defining the message’s payload |
-| `version`           | Semantic version string (`major.minor.patch`)              |
+| `label`             | A short, unique action or event name, e.g., `connect`               |
+| `description`       | Human-readable summary of the vocabulary message                    |
+| `payloadSchemaType` | Type of schema, e.g. `xapi`, `regolith`, or `xapi+regolith`         |
+| `payloadSchema`     | A self-contained JSON Schema defining the message’s payload         |
+| `version`           | Semantic version string (`major.minor.patch`)                       |
 
 Example manifest file names follow the pattern:  
 👉 `VocabularyManifest/{label}.json`

@@ -1,7 +1,27 @@
 # Codepic Star Citizen MFD
 
 ## Overview
-Codepic Star Citizen MFD is a system designed to act as a physical Multi-Function Display (MFD) for the game "Star Citizen." It enhances gameplay and immersion by providing a real-time external interface for controlling and visualizing in-game systems. The system can be hosted on a mobile phone, tablet, or another computer, making it versatile for use in a simpit setup or as a standalone gaming accessory.
+Codepic Star Citizen MFD is a system designed to act as a physical Multi-Function Display (MFD). It enhances gameplay and immersion by providing a real-time external interface for controlling and visualizing in-game systems. The system can be hosted on a mobile phone, tablet, or another computer, making it versatile for use in a simpit setup or as a standalone gaming accessory.
+
+### Vocabulary Topology
+```mermaid
+graph LR
+   subgraph Host1Scope["Host 1 Scope"]
+      Client
+      Host["Host"]
+   end
+   subgraph Host2Scope["Host 2..n Scope"]
+      Client2["Client"]
+      Host2["Host"]
+   end
+   Client --> Host
+   Client2 --> Host2
+   Host --> Relay
+   Host2 --> Relay
+   Relay --> Bridge
+   Relay --> Pipeline
+   Relay --> Schema
+```
 
 ## Features
 - **Real-Time Control**: Interact with in-game systems like shields, weapons, and navigation directly from the physical MFD.
