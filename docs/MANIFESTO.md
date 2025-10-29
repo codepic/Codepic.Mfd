@@ -36,6 +36,10 @@ If a system is routing a message, logging telemetry, or evaluating a command—i
 ### 8. Nothing Built Alone
 Even solo developers build on the shoulders of documentation, tooling, and shared wisdom. Our architecture honors that. We never require “figuring it out”—we design for confidence.
 
+## 🌱 The Arc of Stewardship
+
+Anyone should be able to arrive with curiosity, prototype in solitude, and depart having gifted the wider fleet a sturdier language. Clone the repository and tinker without ceremony. When the experiment reveals a signal worth sharing, refine the schemas into organizational form, stage them within the relay, and invite review. Every successful pull request turns a private sketch into a public charter—and the documentation evolves in lockstep so the next explorer ascends even faster.
+
 ## 💡 What This Means, Daily
 
 - If something feels confusing, simplify it.

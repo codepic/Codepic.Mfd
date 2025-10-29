@@ -29,6 +29,17 @@ The platform lets contributors publish vocabularies that describe message contra
 
 > `local` namespaces skip steps 2–4. CI tolerates duplicates but emits warnings to encourage migrations when moving beyond private use.
 
+## Progression Path for Contributors
+
+The platform favors low-friction exploration while paving the road toward publication:
+
+1. **Prototype Freely**: Clone the repository, run hosts and clients locally, and experiment within `local` namespaces without registry overhead.
+2. **Distill the Signal**: When a concept proves valuable, translate the ad-hoc schemas into the organization’s naming conventions and vocabulary structure.
+3. **Stage in the Relay**: Place the refined manifests and supporting assets inside `src/relay` as a proposal-ready package, updating documentation alongside the code so reviewers see intent and context together.
+4. **Graduate via PR**: Submit a pull request that registers the namespace (if needed), promotes the vocabulary to `org` or `global` scope, and calls out any shared utilities that should migrate into `src/lib/` for reuse.
+
+At every step, documentation should evolve in tandem so future contributors can repeat the journey with even less friction.
+
 ## Runtime Expectations
 
 - Relays (future layer) trust the registry snapshot distributed with their deployment—no live DNS lookups during message handling.
