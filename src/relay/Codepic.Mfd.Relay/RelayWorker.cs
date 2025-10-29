@@ -4,7 +4,7 @@ using System.Threading.Tasks;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
-namespace Codepic.StarCitizen.Mfd.Relay;
+namespace Codepic.Mfd.Relay;
 
 public sealed class RelayWorker : BackgroundService
 {

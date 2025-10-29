@@ -4,7 +4,7 @@ This directory hosts ephemeral relay scaffolds while we explore how the mediator
 
 ## Workflow
 
-1. **Clone & Experiment** – Start with local namespaces and prototype freely. Nothing inside `Codepic.StarCitizen.Mfd.Relay/` is sacred.
+1. **Clone & Experiment** – Start with local namespaces and prototype freely. Nothing inside `Codepic.Mfd.Relay/` is sacred.
 2. **Capture the Signal** – When an experiment lands, document the intent in this README or a nested note so reviewers understand the insight.
 3. **Promote Deliberately** – Graduate stable utilities into `src/lib/` and update the docs (see `docs/namespace-governance.md`) so future contributors inherit the playbook.
 4. **Reset When Needed** – It is expected that we delete and recreate this tree multiple times as ideas evolve.
@@ -12,7 +12,7 @@ This directory hosts ephemeral relay scaffolds while we explore how the mediator
 ## Running the Spike
 
 ```pwsh
-cd src/relay/Codepic.StarCitizen.Mfd.Relay
+cd src/relay/Codepic.Mfd.Relay
 dotnet run
 ```
 

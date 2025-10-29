@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.SignalR.Client;
 using System.Runtime.CompilerServices;
-namespace Codepic.StarCitizen.Mfd.Host.Services;
+namespace Codepic.Mfd.Host.Services;
 
 public class Worker(ILogger<Worker> logger) : BackgroundService
 {

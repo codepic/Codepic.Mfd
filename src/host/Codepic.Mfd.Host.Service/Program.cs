@@ -1,4 +1,4 @@
-using Codepic.StarCitizen.Mfd.Host.Services;
+using Codepic.Mfd.Host.Services;
 
 var builder = Host.CreateApplicationBuilder(args);
 builder.Services.AddHostedService<Worker>();

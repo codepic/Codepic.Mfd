@@ -1,6 +1,6 @@
 ﻿using AutoHotkey.Interop;
 
-namespace Codepic.StarCitizen.Mfd.Host.Services.Platform
+namespace Codepic.Mfd.Host.Services.Platform
 {
     internal class Class2
     {

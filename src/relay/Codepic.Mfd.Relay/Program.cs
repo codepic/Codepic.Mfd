@@ -1,4 +1,4 @@
-using Codepic.StarCitizen.Mfd.Relay;
+using Codepic.Mfd.Relay;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 

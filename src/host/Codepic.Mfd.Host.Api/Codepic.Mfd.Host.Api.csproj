@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <RootNamespace>Codepic.StarCitizen.Mfd.Host.Api</RootNamespace>
+    <RootNamespace>Codepic.Mfd.Host.Api</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Codepic.StarCitizen.Mfd.Host.Service\Codepic.StarCitizen.Mfd.Host.Services.csproj" />
+    <ProjectReference Include="..\Codepic.Mfd.Host.Service\Codepic.Mfd.Host.Services.csproj" />
   </ItemGroup>
 
 </Project>

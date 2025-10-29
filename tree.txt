@@ -1,0 +1,742 @@
+Folder PATH listing for volume Windows 
+Volume serial number is B2A5-A75D
+C:.
+│   .gitignore
+│   Codepic.Mfd.code-workspace
+│   Codepic.Mfd.sln
+│   global.json
+│   README.md
+│   tree.txt
+│   
+├───.github
+│   ├───instructions
+│   │       .commit.instructions.md
+│   │       .protocol.alignment.instructions.md
+│   │       
+│   └───prompts
+│           .commit.prompt.md
+│           
+├───docs
+│       client.md
+│       CommndExecutorPattern.md
+│       communication.md
+│       EventFlow.md
+│       Extensibility.md
+│       interaction.md
+│       Lifecycle.md
+│       MANIFESTO.md
+│       MessageBus.md
+│       namespace-governance.md
+│       namespace-verification.md
+│       presentation-layer-design.md
+│       provider-quickstart-repo.md
+│       README.md
+│       server.md
+│       TestingStrategy.md
+│       ui-layer-design.md
+│       vocabularies.md
+│       VocabularyConventions.md
+│       
+└───src
+    ├───client
+    │   │   .gitignore
+    │   │   eslint.config.mjs
+    │   │   next.config.ts
+    │   │   package.json
+    │   │   postcss.config.mjs
+    │   │   README.md
+    │   │   tailwind.config.ts
+    │   │   tsconfig.json
+    │   │   yarn.lock
+    │   │   
+    │   ├───app
+    │   │       favicon.ico
+    │   │       globals.css
+    │   │       layout.tsx
+    │   │       page.tsx
+    │   │       
+    │   └───public
+    │           file.svg
+    │           globe.svg
+    │           next.svg
+    │           vercel.svg
+    │           window.svg
+    │           
+    ├───host
+    │   │   .gitignore
+    │   │   
+    │   ├───Codepic.Mfd.Host.Api
+    │   │   │   appsettings.Development.json
+    │   │   │   appsettings.json
+    │   │   │   Codepic.Mfd.Host.Api.csproj
+    │   │   │   Codepic.Mfd.Host.Api.http
+    │   │   │   labels.ahk
+    │   │   │   Program.cs
+    │   │   │   
+    │   │   ├───bin
+    │   │   │   └───Debug
+    │   │   │       └───net10.0
+    │   │   ├───obj
+    │   │   │   └───Debug
+    │   │   │       └───net10.0
+    │   │   │           │   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+    │   │   │           │   Codepic.Mfd.Host.Api.AssemblyInfo.cs
+    │   │   │           │   Codepic.Mfd.Host.Api.AssemblyInfoInputs.cache
+    │   │   │           │   Codepic.Mfd.Host.Api.GeneratedMSBuildEditorConfig.editorconfig
+    │   │   │           │   Codepic.Mfd.Host.Api.GlobalUsings.g.cs
+    │   │   │           │   
+    │   │   │           ├───ref
+    │   │   │           └───refint
+    │   │   └───Properties
+    │   │           launchSettings.json
+    │   │           
+    │   └───Codepic.Mfd.Host.Service
+    │       │   appsettings.Development.json
+    │       │   appsettings.json
+    │       │   Codepic.Mfd.Host.Services.csproj
+    │       │   NativeMethods.txt
+    │       │   Program.cs
+    │       │   Worker.cs
+    │       │   
+    │       ├───bin
+    │       │   └───Debug
+    │       │       └───net10.0
+    │       ├───Hubs
+    │       │       Mfd.cs
+    │       │       
+    │       ├───obj
+    │       │   └───Debug
+    │       │       └───net10.0
+    │       │           │   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+    │       │           │   Codepic.Mfd.Host.Services.AssemblyInfo.cs
+    │       │           │   Codepic.Mfd.Host.Services.AssemblyInfoInputs.cache
+    │       │           │   Codepic.Mfd.Host.Services.csproj.AssemblyReference.cache
+    │       │           │   Codepic.Mfd.Host.Services.GeneratedMSBuildEditorConfig.editorconfig
+    │       │           │   Codepic.Mfd.Host.Services.GlobalUsings.g.cs
+    │       │           │   
+    │       │           ├───ref
+    │       │           └───refint
+    │       ├───Platform
+    │       │       Class1.cs
+    │       │       Class2.cs
+    │       │       
+    │       └───Properties
+    │               launchSettings.json
+    │               
+    ├───lib
+    │   └───AutoHotkey.Interop
+    │       │   .gitignore
+    │       │   LICENSE
+    │       │   README.md
+    │       │   
+    │       └───src
+    │           ├───AutoHotkey.Interop
+    │           │   │   AhkEscape.cs
+    │           │   │   AutoHotkey.Interop.csproj
+    │           │   │   AutoHotkeyDll.cs
+    │           │   │   AutoHotkeyEngine.cs
+    │           │   │   SafeLibraryHandle.cs
+    │           │   │   
+    │           │   ├───bin
+    │           │   │   └───Debug
+    │           │   │       │   AutoHotkey.Interop.dll
+    │           │   │       │   AutoHotkey.Interop.pdb
+    │           │   │       │   
+    │           │   │       ├───net10.0
+    │           │   │       │   │   AutoHotkey.Interop.deps.json
+    │           │   │       │   │   AutoHotkey.Interop.dll
+    │           │   │       │   │   AutoHotkey.Interop.pdb
+    │           │   │       │   │   
+    │           │   │       │   └───x86
+    │           │   │       │           v2_AutoHotkey.dll
+    │           │   │       │           
+    │           │   │       └───x86
+    │           │   │               v2_AutoHotkey.dll
+    │           │   │               
+    │           │   ├───obj
+    │           │   │   │   AutoHotkey.Interop.csproj.nuget.dgspec.json
+    │           │   │   │   AutoHotkey.Interop.csproj.nuget.g.props
+    │           │   │   │   AutoHotkey.Interop.csproj.nuget.g.targets
+    │           │   │   │   project.assets.json
+    │           │   │   │   project.nuget.cache
+    │           │   │   │   
+    │           │   │   └───Debug
+    │           │   │       │   .NETFramework,Version=v4.5.AssemblyAttributes.cs
+    │           │   │       │   .NETFramework,Version=v4.8.AssemblyAttributes.cs
+    │           │   │       │   AutoHotkey.Interop.csproj.AssemblyReference.cache
+    │           │   │       │   AutoHotkey.Interop.csproj.CoreCompileInputs.cache
+    │           │   │       │   AutoHotkey.Interop.csproj.FileListAbsolute.txt
+    │           │   │       │   AutoHotkey.Interop.dll
+    │           │   │       │   AutoHotkey.Interop.pdb
+    │           │   │       │   DesignTimeResolveAssemblyReferencesInput.cache
+    │           │   │       │   
+    │           │   │       ├───net10.0
+    │           │   │       │   │   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+    │           │   │       │   │   AutoHotkey.Interop.assets.cache
+    │           │   │       │   │   AutoHotkey.Interop.csproj.CoreCompileInputs.cache
+    │           │   │       │   │   AutoHotkey.Interop.csproj.FileListAbsolute.txt
+    │           │   │       │   │   AutoHotkey.Interop.dll
+    │           │   │       │   │   AutoHotkey.Interop.GeneratedMSBuildEditorConfig.editorconfig
+    │           │   │       │   │   AutoHotkey.Interop.pdb
+    │           │   │       │   │   AutoHotkey.Interop.sourcelink.json
+    │           │   │       │   │   
+    │           │   │       │   ├───ref
+    │           │   │       │   │       AutoHotkey.Interop.dll
+    │           │   │       │   │       
+    │           │   │       │   └───refint
+    │           │   │       │           AutoHotkey.Interop.dll
+    │           │   │       │           
+    │           │   │       └───TempPE
+    │           │   ├───Pipes
+    │           │   │       MessageHandlerPipeServer.cs
+    │           │   │       NamedPipeServer.cs
+    │           │   │       pipeclient.ahk
+    │           │   │       PipesModuleLoader.cs
+    │           │   │       
+    │           │   ├───Properties
+    │           │   │       AssemblyInfo.cs
+    │           │   │       
+    │           │   ├───Util
+    │           │   │       AutoHotkeyDllLoader.cs
+    │           │   │       EmbededResourceHelper.cs
+    │           │   │       ProcessorType.cs
+    │           │   │       
+    │           │   ├───x64
+    │           │   │       AutoHotkey.dll
+    │           │   │       v2_AutoHotkey.dll
+    │           │   │       
+    │           │   └───x86
+    │           │           AutoHotkey.dll
+    │           │           v2_AutoHotkey.dll
+    │           │           
+    │           ├───AutoHotkey.Interop.Tests
+    │           │   │   App.config
+    │           │   │   AutoHotkey.Interop.Tests.csproj
+    │           │   │   AutoHotkeyEngineTests.cs
+    │           │   │   functions.ahk
+    │           │   │   packages.config
+    │           │   │   script_exec.ahk
+    │           │   │   
+    │           │   ├───bin
+    │           │   │   └───Debug
+    │           │   │       │   AutoHotkey.Interop.dll
+    │           │   │       │   AutoHotkey.Interop.pdb
+    │           │   │       │   AutoHotkey.Interop.Tests.dll
+    │           │   │       │   AutoHotkey.Interop.Tests.dll.config
+    │           │   │       │   AutoHotkey.Interop.Tests.pdb
+    │           │   │       │   functions.ahk
+    │           │   │       │   script_exec.ahk
+    │           │   │       │   xunit.abstractions.dll
+    │           │   │       │   xunit.abstractions.xml
+    │           │   │       │   xunit.assert.dll
+    │           │   │       │   xunit.assert.pdb
+    │           │   │       │   xunit.assert.xml
+    │           │   │       │   xunit.core.dll
+    │           │   │       │   xunit.core.pdb
+    │           │   │       │   xunit.core.xml
+    │           │   │       │   xunit.execution.desktop.dll
+    │           │   │       │   xunit.execution.desktop.pdb
+    │           │   │       │   xunit.execution.desktop.xml
+    │           │   │       │   xunit.runner.utility.desktop.dll
+    │           │   │       │   xunit.runner.visualstudio.testadapter.dll
+    │           │   │       │   
+    │           │   │       ├───net10.0
+    │           │   │       │   │   .msCoverageSourceRootsMapping_AutoHotkey.Interop.Tests
+    │           │   │       │   │   AutoHotkey.Interop.dll
+    │           │   │       │   │   AutoHotkey.Interop.pdb
+    │           │   │       │   │   AutoHotkey.Interop.Tests.deps.json
+    │           │   │       │   │   AutoHotkey.Interop.Tests.dll
+    │           │   │       │   │   AutoHotkey.Interop.Tests.dll.config
+    │           │   │       │   │   AutoHotkey.Interop.Tests.pdb
+    │           │   │       │   │   AutoHotkey.Interop.Tests.runtimeconfig.json
+    │           │   │       │   │   functions.ahk
+    │           │   │       │   │   Microsoft.TestPlatform.CommunicationUtilities.dll
+    │           │   │       │   │   Microsoft.TestPlatform.CoreUtilities.dll
+    │           │   │       │   │   Microsoft.TestPlatform.CrossPlatEngine.dll
+    │           │   │       │   │   Microsoft.TestPlatform.PlatformAbstractions.dll
+    │           │   │       │   │   Microsoft.TestPlatform.Utilities.dll
+    │           │   │       │   │   Microsoft.VisualStudio.CodeCoverage.Shim.dll
+    │           │   │       │   │   Microsoft.VisualStudio.TestPlatform.Common.dll
+    │           │   │       │   │   Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+    │           │   │       │   │   Newtonsoft.Json.dll
+    │           │   │       │   │   script_exec.ahk
+    │           │   │       │   │   testhost.dll
+    │           │   │       │   │   testhost.exe
+    │           │   │       │   │   xunit.abstractions.dll
+    │           │   │       │   │   xunit.assert.dll
+    │           │   │       │   │   xunit.core.dll
+    │           │   │       │   │   xunit.execution.dotnet.dll
+    │           │   │       │   │   xunit.runner.reporters.netcoreapp10.dll
+    │           │   │       │   │   xunit.runner.utility.netcoreapp10.dll
+    │           │   │       │   │   xunit.runner.visualstudio.testadapter.dll
+    │           │   │       │   │   
+    │           │   │       │   ├───cs
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───de
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───es
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───fr
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───it
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───ja
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───ko
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───pl
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───pt-BR
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───ru
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───tr
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───x86
+    │           │   │       │   │       v2_AutoHotkey.dll
+    │           │   │       │   │       
+    │           │   │       │   ├───zh-Hans
+    │           │   │       │   │       Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │   │       Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │   │       Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │   │       
+    │           │   │       │   └───zh-Hant
+    │           │   │       │           Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+    │           │   │       │           Microsoft.TestPlatform.CoreUtilities.resources.dll
+    │           │   │       │           Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+    │           │   │       │           Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+    │           │   │       │           Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    │           │   │       │           
+    │           │   │       └───x86
+    │           │   │               v2_AutoHotkey.dll
+    │           │   │               
+    │           │   ├───obj
+    │           │   │   │   AutoHotkey.Interop.Tests.csproj.nuget.dgspec.json
+    │           │   │   │   AutoHotkey.Interop.Tests.csproj.nuget.g.props
+    │           │   │   │   AutoHotkey.Interop.Tests.csproj.nuget.g.targets
+    │           │   │   │   project.assets.json
+    │           │   │   │   project.nuget.cache
+    │           │   │   │   
+    │           │   │   └───Debug
+    │           │   │       │   .NETFramework,Version=v4.8.AssemblyAttributes.cs
+    │           │   │       │   AutoHotk.219CBA53.Up2Date
+    │           │   │       │   AutoHotkey.Interop.Tests.csproj.AssemblyReference.cache
+    │           │   │       │   AutoHotkey.Interop.Tests.csproj.CoreCompileInputs.cache
+    │           │   │       │   AutoHotkey.Interop.Tests.csproj.FileListAbsolute.txt
+    │           │   │       │   AutoHotkey.Interop.Tests.dll
+    │           │   │       │   AutoHotkey.Interop.Tests.pdb
+    │           │   │       │   DesignTimeResolveAssemblyReferencesInput.cache
+    │           │   │       │   
+    │           │   │       ├───net10.0
+    │           │   │       │   │   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+    │           │   │       │   │   AutoHotk.219CBA53.Up2Date
+    │           │   │       │   │   AutoHotkey.Interop.Tests.assets.cache
+    │           │   │       │   │   AutoHotkey.Interop.Tests.csproj.AssemblyReference.cache
+    │           │   │       │   │   AutoHotkey.Interop.Tests.csproj.CoreCompileInputs.cache
+    │           │   │       │   │   AutoHotkey.Interop.Tests.csproj.FileListAbsolute.txt
+    │           │   │       │   │   AutoHotkey.Interop.Tests.dll
+    │           │   │       │   │   AutoHotkey.Interop.Tests.GeneratedMSBuildEditorConfig.editorconfig
+    │           │   │       │   │   AutoHotkey.Interop.Tests.genruntimeconfig.cache
+    │           │   │       │   │   AutoHotkey.Interop.Tests.pdb
+    │           │   │       │   │   AutoHotkey.Interop.Tests.sourcelink.json
+    │           │   │       │   │   
+    │           │   │       │   ├───ref
+    │           │   │       │   │       AutoHotkey.Interop.Tests.dll
+    │           │   │       │   │       
+    │           │   │       │   └───refint
+    │           │   │       │           AutoHotkey.Interop.Tests.dll
+    │           │   │       │           
+    │           │   │       └───TempPE
+    │           │   ├───Pipes
+    │           │   │       PipesTests.cs
+    │           │   │       
+    │           │   ├───Properties
+    │           │   │       AssemblyInfo.cs
+    │           │   │       
+    │           │   └───Util
+    │           │           EmbededAhkDllFilesTests.cs
+    │           │           EmbededResourceHelperTests.cs
+    │           │           file.txt
+    │           │           
+    │           ├───Example
+    │           │   │   app.config
+    │           │   │   Example.csproj
+    │           │   │   functions.ahk
+    │           │   │   Program.cs
+    │           │   │   
+    │           │   ├───bin
+    │           │   │   └───Debug
+    │           │   │       │   AutoHotkey.Interop.dll
+    │           │   │       │   AutoHotkey.Interop.pdb
+    │           │   │       │   Example.exe
+    │           │   │       │   Example.exe.config
+    │           │   │       │   Example.pdb
+    │           │   │       │   functions.ahk
+    │           │   │       │   
+    │           │   │       ├───net10.0
+    │           │   │       │   │   AutoHotkey.Interop.dll
+    │           │   │       │   │   AutoHotkey.Interop.pdb
+    │           │   │       │   │   Example.deps.json
+    │           │   │       │   │   Example.dll
+    │           │   │       │   │   Example.dll.config
+    │           │   │       │   │   Example.exe
+    │           │   │       │   │   Example.pdb
+    │           │   │       │   │   Example.runtimeconfig.json
+    │           │   │       │   │   functions.ahk
+    │           │   │       │   │   
+    │           │   │       │   └───x86
+    │           │   │       │           v2_AutoHotkey.dll
+    │           │   │       │           
+    │           │   │       └───x86
+    │           │   │               v2_AutoHotkey.dll
+    │           │   │               
+    │           │   ├───obj
+    │           │   │   │   Example.csproj.nuget.dgspec.json
+    │           │   │   │   Example.csproj.nuget.g.props
+    │           │   │   │   Example.csproj.nuget.g.targets
+    │           │   │   │   project.assets.json
+    │           │   │   │   project.nuget.cache
+    │           │   │   │   
+    │           │   │   └───Debug
+    │           │   │       │   .NETFramework,Version=v4.5.AssemblyAttributes.cs
+    │           │   │       │   .NETFramework,Version=v4.8.AssemblyAttributes.cs
+    │           │   │       │   DesignTimeResolveAssemblyReferencesInput.cache
+    │           │   │       │   Example.csproj.AssemblyReference.cache
+    │           │   │       │   Example.csproj.CoreCompileInputs.cache
+    │           │   │       │   Example.csproj.FileListAbsolute.txt
+    │           │   │       │   Example.csproj.Up2Date
+    │           │   │       │   Example.exe
+    │           │   │       │   Example.exe.config
+    │           │   │       │   Example.pdb
+    │           │   │       │   
+    │           │   │       ├───net10.0
+    │           │   │       │   │   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+    │           │   │       │   │   apphost.exe
+    │           │   │       │   │   Example.assets.cache
+    │           │   │       │   │   Example.csproj.AssemblyReference.cache
+    │           │   │       │   │   Example.csproj.CoreCompileInputs.cache
+    │           │   │       │   │   Example.csproj.FileListAbsolute.txt
+    │           │   │       │   │   Example.csproj.Up2Date
+    │           │   │       │   │   Example.dll
+    │           │   │       │   │   Example.GeneratedMSBuildEditorConfig.editorconfig
+    │           │   │       │   │   Example.genruntimeconfig.cache
+    │           │   │       │   │   Example.pdb
+    │           │   │       │   │   Example.sourcelink.json
+    │           │   │       │   │   
+    │           │   │       │   ├───ref
+    │           │   │       │   │       Example.dll
+    │           │   │       │   │       
+    │           │   │       │   └───refint
+    │           │   │       │           Example.dll
+    │           │   │       │           
+    │           │   │       └───TempPE
+    │           │   └───Properties
+    │           │           AssemblyInfo.cs
+    │           │           
+    │           └───packages
+    │               ├───xunit.2.1.0
+    │               │       .signature.p7s
+    │               │       xunit.2.1.0.nupkg
+    │               │       
+    │               ├───xunit.abstractions.2.0.0
+    │               │   │   .signature.p7s
+    │               │   │   xunit.abstractions.2.0.0.nupkg
+    │               │   │   
+    │               │   └───lib
+    │               │       ├───net35
+    │               │       │       xunit.abstractions.dll
+    │               │       │       xunit.abstractions.xml
+    │               │       │       
+    │               │       └───portable-net45+win+wpa81+wp80+monotouch+monoandroid+Xamarin.iOS
+    │               │               xunit.abstractions.dll
+    │               │               xunit.abstractions.xml
+    │               │               
+    │               ├───xunit.assert.2.1.0
+    │               │   │   .signature.p7s
+    │               │   │   xunit.assert.2.1.0.nupkg
+    │               │   │   
+    │               │   └───lib
+    │               │       ├───dotnet
+    │               │       │       xunit.assert.dll
+    │               │       │       xunit.assert.pdb
+    │               │       │       xunit.assert.xml
+    │               │       │       
+    │               │       └───portable-net45+win8+wp8+wpa81
+    │               │               xunit.assert.dll
+    │               │               xunit.assert.pdb
+    │               │               xunit.assert.xml
+    │               │               
+    │               ├───xunit.core.2.1.0
+    │               │   │   .signature.p7s
+    │               │   │   xunit.core.2.1.0.nupkg
+    │               │   │   
+    │               │   └───build
+    │               │       ├───dnx451
+    │               │       │       _._
+    │               │       │       
+    │               │       ├───monoandroid
+    │               │       │       _._
+    │               │       │       
+    │               │       ├───monotouch
+    │               │       │       _._
+    │               │       │       
+    │               │       ├───net45
+    │               │       │       _._
+    │               │       │       
+    │               │       ├───portable-net45+win8+wp8+wpa81
+    │               │       │       xunit.core.props
+    │               │       │       
+    │               │       ├───win8
+    │               │       │       _._
+    │               │       │       
+    │               │       ├───win81
+    │               │       │       xunit.core.props
+    │               │       │       
+    │               │       ├───wp8
+    │               │       │       _._
+    │               │       │       
+    │               │       ├───wpa81
+    │               │       │       xunit.core.props
+    │               │       │       
+    │               │       ├───xamarinios
+    │               │       │       _._
+    │               │       │       
+    │               │       └───_desktop
+    │               │               xunit.execution.desktop.dll
+    │               │               
+    │               ├───xunit.extensibility.core.2.1.0
+    │               │   │   .signature.p7s
+    │               │   │   xunit.extensibility.core.2.1.0.nupkg
+    │               │   │   
+    │               │   └───lib
+    │               │       ├───dotnet
+    │               │       │       xunit.core.dll
+    │               │       │       xunit.core.dll.tdnet
+    │               │       │       xunit.core.pdb
+    │               │       │       xunit.core.xml
+    │               │       │       xunit.runner.tdnet.dll
+    │               │       │       xunit.runner.utility.desktop.dll
+    │               │       │       
+    │               │       └───portable-net45+win8+wp8+wpa81
+    │               │               xunit.core.dll
+    │               │               xunit.core.dll.tdnet
+    │               │               xunit.core.pdb
+    │               │               xunit.core.xml
+    │               │               xunit.runner.tdnet.dll
+    │               │               xunit.runner.utility.desktop.dll
+    │               │               
+    │               ├───xunit.extensibility.execution.2.1.0
+    │               │   │   .signature.p7s
+    │               │   │   xunit.extensibility.execution.2.1.0.nupkg
+    │               │   │   
+    │               │   └───lib
+    │               │       ├───dnx451
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───dotnet
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───monoandroid
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───monotouch
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───net45
+    │               │       │       xunit.execution.desktop.dll
+    │               │       │       xunit.execution.desktop.pdb
+    │               │       │       xunit.execution.desktop.xml
+    │               │       │       
+    │               │       ├───portable-net45+win8+wp8+wpa81
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───win8
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───wp8
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       ├───wpa81
+    │               │       │       xunit.execution.dotnet.dll
+    │               │       │       xunit.execution.dotnet.pdb
+    │               │       │       xunit.execution.dotnet.xml
+    │               │       │       
+    │               │       └───xamarinios
+    │               │               xunit.execution.dotnet.dll
+    │               │               xunit.execution.dotnet.pdb
+    │               │               xunit.execution.dotnet.xml
+    │               │               
+    │               ├───xunit.runner.console.2.1.0
+    │               │   │   .signature.p7s
+    │               │   │   xunit.runner.console.2.1.0.nupkg
+    │               │   │   
+    │               │   └───tools
+    │               │           HTML.xslt
+    │               │           NUnitXml.xslt
+    │               │           xunit.abstractions.dll
+    │               │           xunit.console.exe
+    │               │           xunit.console.exe.config
+    │               │           xunit.console.x86.exe
+    │               │           xunit.console.x86.exe.config
+    │               │           xunit.runner.reporters.desktop.dll
+    │               │           xunit.runner.utility.desktop.dll
+    │               │           xUnit1.xslt
+    │               │           
+    │               └───xunit.runner.visualstudio.2.1.0
+    │                   │   .signature.p7s
+    │                   │   xunit.runner.visualstudio.2.1.0.nupkg
+    │                   │   
+    │                   └───build
+    │                       ├───monoandroid
+    │                       │       _._
+    │                       │       
+    │                       ├───monotouch
+    │                       │       _._
+    │                       │       
+    │                       ├───net20
+    │                       │       xunit.runner.visualstudio.props
+    │                       │       
+    │                       ├───portable-net45+win8+wp8+wpa81
+    │                       │       xunit.runner.visualstudio.props
+    │                       │       
+    │                       ├───uap10.0
+    │                       │       xunit.runner.visualstudio.props
+    │                       │       xunit.runner.visualstudio.targets
+    │                       │       xunit.runner.visualstudio.uwp.dll
+    │                       │       xunit.runner.visualstudio.uwp.pri
+    │                       │       
+    │                       ├───win8
+    │                       │       _._
+    │                       │       
+    │                       ├───win81
+    │                       │       xunit.runner.visualstudio.props
+    │                       │       xunit.runner.visualstudio.targets
+    │                       │       xunit.runner.visualstudio.win81.dll
+    │                       │       xunit.runner.visualstudio.win81.pri
+    │                       │       
+    │                       ├───wp8
+    │                       │       _._
+    │                       │       
+    │                       ├───wpa81
+    │                       │       xunit.runner.visualstudio.props
+    │                       │       xunit.runner.visualstudio.targets
+    │                       │       xunit.runner.visualstudio.wpa81.dll
+    │                       │       xunit.runner.visualstudio.wpa81.pri
+    │                       │       
+    │                       ├───xamarinios
+    │                       │       _._
+    │                       │       
+    │                       └───_common
+    │                               xunit.abstractions.dll
+    │                               xunit.runner.utility.desktop.dll
+    │                               xunit.runner.utility.dotnet.dll
+    │                               xunit.runner.visualstudio.testadapter.dll
+    │                               
+    └───relay
+        │   README.md
+        │   
+        └───Codepic.Mfd.Relay
+            │   appsettings.Development.json
+            │   appsettings.json
+            │   Codepic.Mfd.Relay.csproj
+            │   Program.cs
+            │   RelayWorker.cs
+            │   
+            ├───bin
+            │   └───Debug
+            │       └───net10.0
+            ├───obj
+            │   └───Debug
+            │       └───net10.0
+            │           │   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+            │           │   Codepic.Mfd.Relay.AssemblyInfo.cs
+            │           │   Codepic.Mfd.Relay.AssemblyInfoInputs.cache
+            │           │   Codepic.Mfd.Relay.GeneratedMSBuildEditorConfig.editorconfig
+            │           │   Codepic.Mfd.Relay.GlobalUsings.g.cs
+            │           │   
+            │           ├───ref
+            │           └───refint
+            ├───Properties
+            │       launchSettings.json
+            │       
+            └───Relay
+                ├───Bridges
+                │       README.md
+                │       
+                ├───Pipelines
+                │       README.md
+                │       
+                └───Providers
+                        README.md
+                        

@@ -1,5 +1,5 @@
-using Codepic.StarCitizen.Mfd.Host.Services;
-using Codepic.StarCitizen.Mfd.Host.Services.Hubs;
+using Codepic.Mfd.Host.Services;
+using Codepic.Mfd.Host.Services.Hubs;
 using System.Net;
 using System.Net.Sockets;
 

@@ -4,7 +4,7 @@ using Windows.Win32.UI.WindowsAndMessaging;
 using Windows.Win32.Foundation;
 using System.Diagnostics;
 
-namespace Codepic.StarCitizen.Mfd.Host.Services.Platform
+namespace Codepic.Mfd.Host.Services.Platform
 {
     public class Class1
     {

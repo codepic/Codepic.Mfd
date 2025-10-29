@@ -1,8 +1,8 @@
-﻿using Codepic.StarCitizen.Mfd.Host.Services.Platform;
+﻿using Codepic.Mfd.Host.Services.Platform;
 using Microsoft.AspNetCore.SignalR;
 using SharpHook;
 
-namespace Codepic.StarCitizen.Mfd.Host.Services.Hubs;
+namespace Codepic.Mfd.Host.Services.Hubs;
 
 public partial class Mfd : Hub
 {
