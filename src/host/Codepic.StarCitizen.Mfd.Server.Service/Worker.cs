@@ -5,19 +5,21 @@ namespace Codepic.StarCitizen.Mfd.Server.Services;
 public class Worker(ILogger<Worker> logger) : BackgroundService
 {
     private readonly ILogger<Worker> _logger = logger;
-    private HubConnection _connection;
+    private HubConnection? _connection;
 
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
 
-        _connection = new HubConnectionBuilder()
+        var connection = new HubConnectionBuilder()
             .WithUrl("https://localhost:7433/hub")
             .WithAutomaticReconnect()
             .Build();
 
-        await _connection.StartAsync();
+        _connection = connection;
 
-        _connection.On<string, string>("ServerMessage", (timestamp, message) =>
+        await connection.StartAsync();
+
+        connection.On<string, string>("ServerMessage", (timestamp, message) =>
         {
             _logger.LogInformation("{timestamp} : {message}", timestamp, message);
         });
